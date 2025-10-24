@@ -1,0 +1,97 @@
+.form_add {
+    height: 73vh;
+
+    form {
+        .buttons {
+            margin-top: 20px;
+
+        }
+
+        #del {
+            background-color: rgb(219, 129, 129);
+            margin-right: 10%;
+        }
+    }
+}
+
+.modeltable {
+    border-radius: 10px;
+    border: solid 2px;
+    border-color: black;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--dark-10);
+    margin-top: 40px;
+    margin-left: 15%;
+    width: 70%;
+    height: 70vh;
+    overflow-y: scroll;
+
+    table {
+
+        tr {
+            cursor: pointer;
+
+            th {
+                background-color: rgb(16, 14, 20);
+                color: white;
+                font-size: 19px;
+                padding: 10px 0px;
+            }
+
+            td {
+                max-width: 150px;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                color: antiquewhite;
+                padding: 10px 10px;
+
+            }
+        }
+    }
+
+}
+
+.paragrafodata {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    text-wrap: wrap;
+    max-height: 65px;
+    max-width: 100px;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+    
+
+    color: antiquewhite;
+    padding: 10px 10px;
+}
+
+tr:hover {
+    background-color: rgb(16, 14, 20);
+}
+
+.modeltable::-webkit-scrollbar {
+    display: none;
+}
+
+@media(max-width: 600px) {
+    .modeltable {
+        margin-top: 40px;
+        margin-left: 2.5%;
+        width: 95%;
+        height: 70vh;
+        overflow-y: scroll;
+
+    }
+
+    table {
+        tr {
+            td {
+                max-width: 2px;
+                overflow: hidden;
+            }
+        }
+    }
+
+}

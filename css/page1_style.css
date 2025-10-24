@@ -1,0 +1,172 @@
+.container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+body {
+  background-color: rgb(22, 22, 22);
+}
+
+header {
+  text-align: center;
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: var(--brand-color);
+  color: white;
+  height: 16vh;
+
+  h1 {
+    margin-top: 25px;
+  }
+
+  .navi {
+    background-color: var(--dark-10);
+    margin-top: 37px;
+
+    a {
+      font-size: 20px;
+      margin-left: 35px;
+      color: white;
+    }
+
+    a:hover {
+      color: bisque;
+    }
+  }
+}
+
+.sectionteste {
+  margin-top: 5%;
+  padding-bottom: 40px;
+  width: 80%;
+  height: 100%;
+
+  .article {
+    background-color: var(--dark-10);
+    border: 1px solid rgb(22, 22, 22);
+    border-radius: 0px;
+    width: 100%;
+    padding: 5px;
+    padding-bottom: 15px;
+    margin-left: 15%;
+    margin-bottom: 10%;
+    flex-direction: row;
+    display: flex;
+  }
+
+  .article:hover {
+    border-color: var(--brand-color);
+  }
+
+  .newsimg {
+    width: 40%;
+    height: 100%;
+
+    img {
+      border: 1px solid rgb(22, 22, 22);
+      border-radius: 0px;
+      width: 350px;
+      margin-top: 18px;
+    }
+  }
+
+  .news {
+    width: 60%;
+    margin-top: 30px;
+    height: 100%;
+
+    h2 {
+      color: white;
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    p {
+      color: white;
+      font-size: 16px;
+    }
+  }
+}
+
+.errorContent{
+  margin-top: 2%;
+  padding-bottom: 40px;
+  width: 100%;
+  height: 100%;
+
+  .errorGetLayot{
+    background-color: var(--dark-10);
+    border: 1px solid rgb(22, 22, 22);
+    border-radius: 0px;
+    width: 75%;
+    padding: 15px;
+    padding-bottom: 15px;
+    margin-left: 15%;
+    flex-direction: column;
+    display: flex;
+
+    .errorGetMessage{
+      h2{
+        text-align: center;
+        color: rgb(241, 57, 57);
+        font-size: 30px;
+        margin-bottom: 20px;
+      }
+
+      p{
+        color: tomato;
+        font-size: 20px;
+      }
+    }
+
+  }
+
+}
+
+@media(max-width: 600px) {
+  header {
+
+    .navi {
+      margin-top: 25px;
+
+      a {
+        margin-top: 50px;
+      }
+    }
+  }
+
+  .sectionteste {
+    width: 70%;
+    margin-left: 5%;
+
+    .article {
+      flex-direction: column;
+      display: flex;
+    }
+
+    .newsimg {
+      img {
+        width: 250px;
+        margin-left: 15px;
+      }
+    }
+
+    .news {
+      width: 90%;
+
+      h2 {
+        margin-left: 15px;
+      }
+
+      p {
+        margin-left: 15px;
+      }
+    }
+
+  }
+}

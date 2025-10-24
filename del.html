@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="css/adm.css">
+    <link rel="stylesheet" href="css/del.css">
+</head>
+
+<body>
+
+    <div class="container" id="container">
+        <header>
+            <div class="title">
+                <h1>Daily News RS</h1>
+            </div>
+
+            <div class="navi">
+                <nav>
+                    <a href="page_1.html">
+                        Home
+                    </a>
+
+                    <a href="add.html">
+                        Criar noticia
+                    </a>
+
+                    <a href="adds.html">
+                        Criar multiplas noticias
+                    </a>
+
+                    <a href="att.html">
+                        Atualizar noticia
+                    </a>
+
+                    <a href="att.html">
+                        Deletar noticia
+                    </a>
+                </nav>
+            </div>
+
+        </header>
+
+        <div class="form_add" id="form_add">
+            <form id="formlabels" onsubmit="delData(event)">
+
+                <div class="divInputLabel">
+                    <label for="id" id="idLabel"> Id da notícia: </label>
+                    <input type="text" id="id">
+                </div>
+
+                <div class="buttons">
+                    <button class="bt" id="send"> Deletar </button>
+                </div>
+
+            </form>
+        </div>
+
+    </div>
+
+<script src="js/add.js"></script>
+<script src="js/att.js"></script>
+<script src="js/del.js"></script>
+</body>
+
+</html>

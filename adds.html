@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="css/adm.css">
+    <link rel="stylesheet" href="css/addAll.css">
+</head>
+
+<body>
+
+    <div class="container" id="container">
+        <header>
+            <div class="title">
+                <h1>Daily News RS</h1>
+            </div>
+
+            <div class="navi">
+                <nav>
+                    <a href="page_1.html">
+                        Home
+                    </a>
+
+                    <a href="add.html">
+                        Criar noticia
+                    </a>
+
+                    <a href="adds.html">
+                        Criar multiplas noticias
+                    </a>
+
+                    <a href="att.html">
+                        Atualizar noticia
+                    </a>
+
+                </nav>
+            </div>
+
+        </header>
+
+
+        <div class="form_add2" id="form_add">
+            <form id="formlabels" class="formlabels" onsubmit="addAllData(event)">
+                <div class="button_add_all">
+                    <button class="bt" id="plus" onclick="addLayotNews()" type="button"> + </button>
+                    <button class="bt" id="send"> Enviar </button>
+                </div>
+                <div class="formdivs" id="formdivs">
+                    <div class="divInputLabel">
+                        <label for="img" id="imgLabel" class="imglabel"> Caminho da imagem: </label>
+                        <input type="text" id="img" class="imgInput">
+                    </div>
+
+                    <div class="divInputLabel">
+                        <label for="title" id="titleLabel" class="titlelabel">Titulo da noticia: </label>
+                        <input type="text" id="title" class="titleInput">
+                    </div>
+
+                    <div class="divInputLabel">
+                        <label for="paragrafo" id="paragrafoLabel" class="paragrafolabel">Paragrafo da noticia: </label>
+                        <input type="text" id="paragrafo" class="paragrafoInput">
+                    </div>
+                </div>
+
+            </form>
+        </div>
+
+    </div>
+
+
+    <script src="js/addAll.js"></script>
+</body>
+
+</html>
